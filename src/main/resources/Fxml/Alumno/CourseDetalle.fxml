@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="750.0" prefWidth="850.0" stylesheets="@../../Styles/style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.javafxcampusvirtual.Controllers.Alumno.CourseDetalleController">
+    <children>
+        <VBox prefHeight="800.0" prefWidth="800.0" spacing="10.0" style="-fx-padding: 20;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <Accordion>
+                    <panes>
+                        <TitledPane text="Guía de aprendizaje. Anexos">
+                            <content>
+                                <VBox spacing="10.0">
+                                    <children>
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="PAPERCLIP" size="20" />
+                                                <Label text="Guía de aprendizaje" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <TitledPane text="Introducción">
+                            <content>
+                                <VBox spacing="10.0">
+                                    <children>
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="PAPERCLIP" size="20" />
+                                                <Label text="Guía de aprendizaje" />
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <TitledPane text="Unidad 1. POO y Programación Genérica">
+                            <content>
+                                <VBox spacing="5.0">
+                                    <children>
+                                        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="text-description" text="En este capítulo revisaremos los conceptos fundamentales de clase (unidad básica de encapsulamiento) y sus modificadores de acceso, como método básico de definición de nuevos tipos por parte del programador..." wrappingWidth="750.0" />
+
+                                        <Label styleClass="section-header" text="Temario" />
+
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="PAPERCLIP" size="20" />
+                                                <Label text="Fundamentos de Programación Orientada a Objetos" />
+                                            </children>
+                                        </HBox>
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="PAPERCLIP" size="20" />
+                                                <Label text="Fundamentos de Programación Orientada a Objetos" />
+                                            </children>
+                                        </HBox>
+
+                                        <Label styleClass="section-header" text="Actividad" />
+
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="TASKS" size="20" />
+                                                <VBox>
+                                                    <children>
+                                                        <Label styleClass="task-title" text="Actividad UA1: Configurando nuestros equipos" />
+                                                        <HBox spacing="10.0">
+                                                            <children>
+                                                                <Label styleClass="task-date" text="1 de feb" />
+                                                                <Label styleClass="task-date" text=" • 10 pts" />
+                                                            </children>
+                                                        </HBox>
+                                                    </children>
+                                                </VBox>
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <TitledPane text="Unidad 2. Elementos de programación avanzada">
+                            <content>
+                                <VBox spacing="5.0">
+                                    <children>
+                                        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="text-description" text="En este segundo capítulo analizaremos en detalle la estructura del espacio de memoria virtual asignado a un proceso..." wrappingWidth="750.0" />
+
+                                        <Label styleClass="section-header" text="Temario" />
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="PAPERCLIP" size="20" />
+                                                <Label text="Memoria dinámica" />
+                                            </children>
+                                        </HBox>
+
+                                        <Label styleClass="section-header" text="Actividad" />
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="TASKS" size="20" />
+                                                <VBox>
+                                                    <children>
+                                                        <Label styleClass="task-title" text="Actividad 2. Gestión de memoria y Punteros" />
+                                                        <HBox spacing="10.0">
+                                                            <children>
+                                                                <Label styleClass="task-date" text="17 de mar" />
+                                                                <Label styleClass="task-date" text=" • 10 pts" />
+                                                            </children>
+                                                        </HBox>
+                                                    </children>
+                                                </VBox>
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+
+                        <TitledPane text="Unidad 3. Arrays dinámicos">
+                            <content>
+                                <VBox spacing="5.0">
+                                    <children>
+                                        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="text-description" text="En este capítulo analizaremos en detalle la implementación de varias estructuras de datos..." wrappingWidth="750.0" />
+
+                                        <Label styleClass="section-header" text="Temario" />
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="PAPERCLIP" size="20" />
+                                                <Label text="Clase Dynarray . Semántica de copia" />
+                                            </children>
+                                        </HBox>
+
+                                        <Label styleClass="section-header" text="Actividad" />
+                                        <HBox styleClass="list-item">
+                                            <children>
+                                                <FontAwesomeIconView glyphName="TASKS" size="20" />
+                                                <VBox>
+                                                    <children>
+                                                        <Label styleClass="task-title" text="Actividad Dynarray" />
+                                                        <HBox spacing="10.0">
+                                                            <children>
+                                                                <Label styleClass="task-date" text="17 de mar" />
+                                                                <Label styleClass="task-date" text=" • 10 pts" />
+                                                            </children>
+                                                        </HBox>
+                                                    </children>
+                                                </VBox>
+                                            </children>
+                                        </HBox>
+                                    </children>
+                                </VBox>
+                            </content>
+                        </TitledPane>
+                    </panes>
+                </Accordion>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

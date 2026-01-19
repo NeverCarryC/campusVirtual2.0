@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="750.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.javafxcampusvirtual.Controllers.Alumno.TableroController">
+   <children>
+      <Text layoutX="271.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Conteinido de Tablero" underline="true" wrappingWidth="355.0019721984863" />
+   </children>
+</AnchorPane>

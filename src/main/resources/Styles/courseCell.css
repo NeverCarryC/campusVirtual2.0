@@ -1,0 +1,58 @@
+/* courseCell.css */
+
+/* 1. 整个卡片容器 */
+.course-cell-container {
+    -fx-background-color: #FFFFFF; /* 白色背景 */
+    -fx-background-radius: 10;     /* 圆角 */
+    -fx-border-radius: 10;
+    /* 轻微的投影效果，让卡片看起来是浮起来的 */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 2);
+    -fx-border-color: transparent;
+    -fx-border-width: 1;
+}
+
+/* 鼠标悬停在某一行课程上时的效果 */
+.course-cell-container:hover {
+    -fx-background-color: #F9F9F9;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 3); /* 加深阴影 */
+    -fx-cursor: hand; /* 鼠标变手型 */
+}
+
+/* 2. 左侧图标样式 */
+.course-icon {
+    -fx-fill: #4db4d7; /* 与侧边栏呼应的蓝色 */
+}
+
+/* 3. 课程标题文字 */
+.course-title {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* 4. 铃铛按钮 (透明按钮) */
+.icon-btn {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+.icon-btn:hover .notification-icon {
+    -fx-fill: #e63946; /* 悬停时铃铛变红 */
+}
+.notification-icon {
+    -fx-fill: #aaaaaa; /* 默认灰色 */
+}
+
+/* 5. "Abrir/Entrar" 主按钮 */
+.action-btn {
+    -fx-background-color: #4db4d7; /* 品牌蓝 */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20; /* 胶囊形状 */
+    -fx-cursor: hand;
+}
+
+.action-btn:hover {
+    -fx-background-color: #3aa0c2; /* 深一点的蓝色 */
+    -fx-effect: dropshadow(three-pass-box, rgba(77, 180, 215, 0.4), 5, 0, 0, 1);
+}

@@ -1,0 +1,102 @@
+/* login.css */
+
+/* 1. 左侧 Sidebar 样式 */
+.login-sidebar {
+    /* 漂亮的深色渐变背景 */
+    -fx-background-color: linear-gradient(to bottom right, #2D3447, #1b1f2b);
+    -fx-spacing: 20;
+}
+
+.sidebar-icon {
+    -fx-fill: #4db4d7; /* 品牌蓝 */
+    -fx-effect: dropshadow(three-pass-box, rgba(77, 180, 215, 0.4), 10, 0, 0, 0);
+}
+
+.sidebar-title {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-weight: bold;
+    -fx-font-size: 28px;
+    -fx-fill: white;
+}
+
+.sidebar-subtitle {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 14px;
+    -fx-fill: #a0a2ab;
+    -fx-padding: 10 0 0 0;
+}
+
+/* 2. 右侧表单区域 */
+.login-form-container {
+    -fx-background-color: white;
+}
+
+.login-header {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2D3447;
+}
+
+.login-subheader {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 14px;
+    -fx-text-fill: #888888;
+}
+
+/* 3. 输入框标签 */
+.field-label {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #888888;
+}
+
+/* 4. 输入框 (Material 风格：只有下划线) */
+.input-field {
+    -fx-background-color: transparent;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 0 2 0; /* 只有底部有2px的线 */
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-padding: 5 0 5 0; /* 调整文字位置 */
+}
+
+/* 聚焦时，下划线变蓝 */
+.input-field:focused {
+    -fx-border-color: #4db4d7;
+}
+
+/* 5. ChoiceBox 美化 */
+.custom-choice-box {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 2;
+}
+
+.custom-choice-box:focused, .custom-choice-box:hover {
+    -fx-border-color: #4db4d7;
+}
+
+/* 6. 登录按钮 */
+.login-btn {
+    -fx-background-color: #4db4d7; /* 品牌蓝 */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30; /* 大圆角 */
+    -fx-cursor: hand;
+    /* 按钮投影 */
+    -fx-effect: dropshadow(three-pass-box, rgba(77, 180, 215, 0.4), 10, 0, 0, 5);
+}
+
+.login-btn:hover {
+    -fx-background-color: #3aa0c2;
+    -fx-effect: dropshadow(three-pass-box, rgba(77, 180, 215, 0.6), 12, 0, 0, 5);
+}
+
+.login-btn-icon {
+    -fx-fill: white;
+}

@@ -1,0 +1,82 @@
+/* sidebar.css */
+
+/* 1. 主容器样式 */
+.sidebar-container {
+
+   -fx-background-color: #2D3447; /* 深蓝灰色背景 */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 0); /* 侧边栏右侧投影 */
+}
+
+/* 2. Logo 区域 */
+.logo-container {
+    -fx-border-color: transparent transparent rgba(255, 255, 255, 0.1) transparent; /* 底部淡分割线 */
+    -fx-border-width: 0 0 1 0;
+}
+
+.logo-text {
+    -fx-fill: white;
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+.logo-icon {
+    -fx-fill: #4db4d7; /* 亮蓝色图标 */
+}
+
+/* 3. 通用菜单按钮样式 */
+.menu-btn {
+    -fx-background-color: transparent; /* 透明背景 */
+    -fx-text-fill: #a0a2ab; /* 浅灰色文字 */
+
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT; /* 文字左对齐 */
+    -fx-padding: 0 0 0 20; /* 左侧留空 */
+    -fx-border-width: 0 0 0 3; /* 左边框准备做指示条 */
+    -fx-border-color: transparent;
+}
+
+/* 按钮图标颜色 */
+.menu-btn .glyph-icon {
+    -fx-fill: #a0a2ab;
+}
+
+/* 鼠标悬停效果 */
+.menu-btn:hover {
+    -fx-background-color: #3C4459; /* 稍微亮一点的背景 */
+
+    -fx-text-fill: white;
+    -fx-border-color: #4db4d7; /* 左侧亮起蓝色指示条 */
+}
+
+.menu-btn:hover .glyph-icon {
+    -fx-fill: #4db4d7; /* 图标变亮 */
+}
+
+/* 选中状态 (如果你在代码里设置了 focused 或者 active) */
+.menu-btn:focused {
+    -fx-background-color: #3C4459;
+    -fx-text-fill: white;
+    -fx-border-color: #4db4d7;
+}
+
+/* 4. Logout 按钮特殊样式 */
+.logout-btn {
+    -fx-background-color: #e63946; /* 红色背景 */
+    -fx-background-radius: 20; /* 圆角胶囊形状 */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.logout-btn:hover {
+    -fx-background-color: #ff4d5a;
+    -fx-effect: dropshadow(three-pass-box, rgba(230, 57, 70, 0.4), 10, 0, 0, 0);
+}
+
+.logout-btn .glyph-icon {
+    -fx-fill: white;
+}

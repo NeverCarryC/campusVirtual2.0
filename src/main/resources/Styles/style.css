@@ -1,0 +1,118 @@
+/* style.css */
+
+/* 1. 全局设置：字体和背景 */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+    -fx-background-color: #f4f6f8; /* 网页常见的浅灰背景 */
+    -fx-font-size: 14px;
+}
+
+/* 2. Accordion (手风琴) 容器去边框 */
+.accordion {
+    -fx-background-color: transparent;
+}
+
+/* 3. TitledPane (每一个折叠面板) */
+.titled-pane {
+    -fx-text-fill: #333333;
+    -fx-background-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2); /* 轻微阴影，制造卡片感 */
+    -fx-padding: 0 0 10 0; /* 面板之间的间距 */
+}
+
+/* 3.1 面板的标题栏 (Header) */
+.titled-pane > .title {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 4 4 0 0; /* 上方圆角 */
+    -fx-padding: 15px;
+    -fx-border-color: transparent transparent #e0e0e0 transparent; /* 仅保留底部分隔线 */
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+}
+
+/* 鼠标悬停在标题栏时的效果 */
+.titled-pane > .title:hover {
+    -fx-background-color: #fcfcfc;
+    -fx-cursor: hand;
+}
+
+/* 选中/展开时的标题栏颜色 (可选：像网页一样高亮) */
+.titled-pane:focused > .title {
+    -fx-color: -fx-base; /* 移除默认蓝框 */
+}
+
+/* 3.2 面板的展开内容区域 (Content) */
+.titled-pane > .content {
+    -fx-background-color: white;
+    -fx-background-radius: 0 0 4 4; /* 下方圆角 */
+    -fx-border-color: transparent;
+    -fx-padding: 20px;
+}
+
+/* 4. 文本内容的样式 */
+.text-description {
+    -fx-fill: #555555;
+    -fx-font-smoothing-type: lcd;
+    -fx-line-spacing: 5px; /* 增加行高，提升阅读体验 */
+}
+
+/* 5. 分区小标题 (如 TEMARIO, ACTIVIDAD) */
+.section-header {
+    -fx-text-fill: #3F3F3F; /* 网页常用的主色调蓝 */
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+    -fx-padding: 15 0 10 0; /* 上下留白 */
+    -fx-text-transform: uppercase; /* 全部大写 */
+}
+
+/* 6. 列表项容器 (HBox) */
+.list-item {
+    -fx-padding: 10px;
+    -fx-background-radius: 4px;
+    -fx-spacing: 15px; /* 图标和文字的间距 */
+    -fx-alignment: CENTER_LEFT;
+}
+
+.list-item:hover {
+    -fx-background-color: #f1f3f5; /* 鼠标悬停变灰 */
+    -fx-cursor: hand;
+}
+
+/* 7. 图标样式 */
+.glyph-icon {
+    -fx-fill: #6c757d; /* 默认灰色图标 */
+}
+
+.list-item:hover .glyph-icon {
+    -fx-fill: #007bff; /* 悬停时图标变蓝 */
+}
+
+/* 特殊：作业/任务的样式 */
+.task-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+.task-date {
+    -fx-text-fill: #888888;
+    -fx-font-size: 12px;
+}
+
+
+/* 修改折叠小箭头（三角形）的颜色 */
+.titled-pane > .title > .arrow-button > .arrow {
+    -fx-background-color: #666666; /* 默认灰色 */
+}
+
+/* 当 TitledPane 被选中/聚焦时，防止箭头变蓝 */
+.titled-pane:focused > .title > .arrow-button > .arrow {
+    -fx-background-color:#666666; /* 你可以改为你喜欢的现代蓝，或者改回灰色 #666666 */
+}
+
+/* 鼠标悬停在标题栏时箭头的颜色 */
+.titled-pane:hover > .title > .arrow-button > .arrow {
+    -fx-background-color: #333333;
+}
+
+

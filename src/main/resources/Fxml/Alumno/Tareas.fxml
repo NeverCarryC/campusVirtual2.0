@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="750.0" prefWidth="850.0" styleClass="content-view" stylesheets="@../../Styles/tareas.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.javafxcampusvirtual.Controllers.Alumno.TareasController">
+    <children>
+        <VBox layoutX="30.0" layoutY="30.0" spacing="20.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="30.0">
+            <children>
+
+                <HBox alignment="CENTER_LEFT" spacing="20.0">
+                    <children>
+                        <VBox>
+                            <children>
+                                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="page-title" text="Mis Tareas" />
+                                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="page-subtitle" text="Gestiona tus actividades pendientes" />
+                            </children>
+                        </VBox>
+                        <Region HBox.hgrow="ALWAYS" />
+                        <HBox alignment="CENTER" maxHeight="-Infinity" prefHeight="40.0" styleClass="search-box">
+                            <children>
+                                <TextField promptText="Buscar tarea..." styleClass="search-field" />
+                                <FontAwesomeIconView glyphName="SEARCH" size="16" styleClass="search-icon" />
+                            </children>
+                        </HBox>
+                    </children>
+                </HBox>
+
+                <HBox spacing="15.0">
+                    <children>
+                        <Button mnemonicParsing="false" styleClass="filter-btn, active-filter" text="Todas" />
+                        <Button mnemonicParsing="false" styleClass="filter-btn" text="Pendientes" />
+                        <Button mnemonicParsing="false" styleClass="filter-btn" text="Completadas" />
+                        <Region HBox.hgrow="ALWAYS" />
+                        <Label styleClass="stat-label" text="3 Pendientes" />
+                    </children>
+                </HBox>
+
+                <ScrollPane fitToWidth="true" styleClass="task-scroll-pane" VBox.vgrow="ALWAYS">
+                    <content>
+                        <VBox spacing="15.0" styleClass="task-list-container">
+                            <children>
+
+                                <HBox alignment="CENTER_LEFT" prefHeight="80.0" styleClass="task-item">
+                                    <children>
+                                        <VBox alignment="CENTER" prefWidth="60.0" styleClass="date-box, date-urgent">
+                                            <children>
+                                                <Label styleClass="date-day" text="19" />
+                                                <Label styleClass="date-month" text="ENE" />
+                                            </children>
+                                        </VBox>
+                                        <VBox alignment="CENTER_LEFT" spacing="5.0" HBox.hgrow="ALWAYS">
+                                            <children>
+                                                <Label styleClass="task-subject" text="Programación Orientada a Objetos" />
+                                                <Label styleClass="task-title" text="Proyecto Final: Sistema de Gestión" />
+                                            </children>
+                                            <padding>
+                                                <Insets left="15.0" />
+                                            </padding>
+                                        </VBox>
+                                        <Label text="Vence hoy">
+                                            <styleClass>
+                                                <String fx:value="status-badge" />
+                                                <String fx:value="status-urgent" />
+                                            </styleClass>
+                                        </Label>
+                                        <Button mnemonicParsing="false" styleClass="action-btn" text="Entregar" />
+                                    </children>
+                                </HBox>
+
+                                <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="80.0" styleClass="task-item">
+                                    <children>
+                                        <VBox alignment="CENTER" prefWidth="60.0" styleClass="date-box, date-normal">
+                                            <children>
+                                                <Label styleClass="date-day" text="25" />
+                                                <Label styleClass="date-month" text="ENE" />
+                                            </children>
+                                        </VBox>
+                                        <VBox alignment="CENTER_LEFT" spacing="5.0" HBox.hgrow="ALWAYS">
+                                            <children>
+                                                <Label styleClass="task-subject" text="Cálculo Integral" />
+                                                <Label styleClass="task-title" text="Ejercicios Unidad 3" />
+                                            </children>
+                                            <padding>
+                                                <Insets left="15.0" />
+                                            </padding>
+                                        </VBox>
+                                        <Label text="Pendiente">
+                                            <styleClass>
+                                                <String fx:value="status-badge" />
+                                                <String fx:value="status-pending" />
+                                            </styleClass>
+                                        </Label>
+                                        <Button mnemonicParsing="false" styleClass="action-btn" text="Ver Detalle" />
+                                    </children>
+                                </HBox>
+
+                                <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="105.0" prefHeight="80.0" styleClass="task-item">
+                                    <children>
+                                        <VBox alignment="CENTER" prefWidth="60.0" styleClass="date-box, date-done">
+                                            <children>
+                                                <Label styleClass="date-day" text="15" />
+                                                <Label styleClass="date-month" text="ENE" />
+                                            </children>
+                                        </VBox>
+                                        <VBox alignment="CENTER_LEFT" spacing="5.0" HBox.hgrow="ALWAYS">
+                                            <children>
+                                                <Label styleClass="task-subject" text="Historia del Arte" />
+                                                <Label styleClass="task-title" text="Ensayo sobre el Renacimiento" />
+                                            </children>
+                                            <padding>
+                                                <Insets left="15.0" />
+                                            </padding>
+                                        </VBox>
+                                        <Label text="Completada">
+                                            <styleClass>
+                                                <String fx:value="status-badge" />
+                                                <String fx:value="status-done" />
+                                            </styleClass>
+                                        </Label>
+                                        <Button disable="true" mnemonicParsing="false" styleClass="action-btn" text="Calificado" />
+                                    </children>
+                                </HBox>
+
+                            </children>
+                            <padding>
+                                <Insets bottom="10.0" right="10.0" top="10.0" />
+                            </padding>
+                        </VBox>
+                    </content>
+                </ScrollPane>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

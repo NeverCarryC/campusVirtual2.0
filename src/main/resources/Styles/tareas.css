@@ -1,0 +1,131 @@
+/* tareas.css */
+
+/* 1. 基础布局 */
+.content-view {
+    -fx-background-color: #F4F6F8;
+}
+
+.page-title {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-fill: #2D3447;
+}
+
+.page-subtitle {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 14px;
+    -fx-fill: #777777;
+}
+
+/* 2. 搜索框 */
+.search-box {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 5, 0, 0, 0);
+    -fx-padding: 0 10 0 10;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-prompt-text-fill: #bbbbbb;
+}
+
+.search-icon {
+    -fx-fill: #bbbbbb;
+}
+
+/* 3. 过滤器按钮 */
+.filter-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #777777;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-color: transparent transparent transparent transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.filter-btn:hover {
+    -fx-text-fill: #4db4d7;
+}
+
+.active-filter {
+    -fx-text-fill: #4db4d7;
+    -fx-border-color: transparent transparent #4db4d7 transparent; /* 底部蓝色线条 */
+}
+
+/* 4. 列表滚动区域 */
+.task-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent; /* 去掉ScrollPane默认白色背景 */
+    -fx-border-color: transparent;
+}
+
+/* 5. 单个作业条目 (卡片) */
+.task-item {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 1);
+    -fx-padding: 10;
+    -fx-spacing: 15;
+}
+
+.task-item:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
+
+/* 6. 左侧日期方块 */
+.date-box {
+    -fx-background-radius: 5;
+    -fx-min-width: 60px;
+}
+.date-day {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.date-month {
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+}
+
+/* 日期颜色变体 */
+.date-urgent { -fx-background-color: #e63946; } /* 红色 */
+.date-normal { -fx-background-color: #f4a261; } /* 橙色 */
+.date-done   { -fx-background-color: #2a9d8f; } /* 绿色 */
+
+/* 7. 中间文字 */
+.task-subject {
+    -fx-font-size: 12px;
+    -fx-text-fill: #888888;
+    -fx-font-weight: bold;
+}
+.task-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* 8. 状态胶囊 (Badge) */
+.status-badge {
+    -fx-padding: 5 15 5 15;
+    -fx-background-radius: 15;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.status-urgent  { -fx-background-color: #ffe5e7; -fx-text-fill: #e63946; }
+.status-pending { -fx-background-color: #fff6e5; -fx-text-fill: #d97706; }
+.status-done    { -fx-background-color: #e2f7f4; -fx-text-fill: #2a9d8f; }
+
+/* 9. 动作按钮 */
+.action-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #4db4d7;
+    -fx-border-radius: 5;
+    -fx-text-fill: #4db4d7;
+    -fx-cursor: hand;
+}
+.action-btn:hover {
+    -fx-background-color: #4db4d7;
+    -fx-text-fill: white;
+}
